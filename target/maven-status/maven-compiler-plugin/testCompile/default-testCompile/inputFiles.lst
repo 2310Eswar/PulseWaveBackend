@@ -1,0 +1,9 @@
+d:\music app\backend\src\test\java\com\musicapp\client\AudiusClientTest.java
+d:\music app\backend\src\test\java\com\musicapp\client\JamendoClientTest.java
+d:\music app\backend\src\test\java\com\musicapp\client\SpotifyClientTest.java
+d:\music app\backend\src\test\java\com\musicapp\client\YouTubeClientTest.java
+d:\music app\backend\src\test\java\com\musicapp\controller\AuthControllerIntegrationTest.java
+d:\music app\backend\src\test\java\com\musicapp\controller\LibraryControllerIntegrationTest.java
+d:\music app\backend\src\test\java\com\musicapp\controller\SongControllerIntegrationTest.java
+d:\music app\backend\src\test\java\com\musicapp\controller\SpotifyControllerIntegrationTest.java
+d:\music app\backend\src\test\java\com\musicapp\controller\TrackControllerIntegrationTest.java
